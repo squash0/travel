@@ -137,8 +137,12 @@ $remaining = $trip['budget'] - $totalCost;
                                             <input type="hidden" name="direction" value="down">
                                             <button type="submit" class="btn tiny">↓</button>
                                         </form>
-                                        <button type="button" class="btn tiny ghost" 
+                                            <button type="button" class="btn tiny ghost" 
                                             onclick="openItemEdit(<?= $i['id'] ?>, '<?= htmlspecialchars(addslashes($i['title'])) ?>', '<?= $i['time'] ?>', '<?= htmlspecialchars(addslashes($i['address'])) ?>', '<?= $i['cost'] ?>', '<?= $day ?>')">Ред.</button>
+                                        <form action="php/deleteItem.php" method="POST" class="inline" 
+                                              onsubmit="return confirm('Удалить пункт «<?= htmlspecialchars($i['title']) ?>»?');">
+                                            <input type="hidden" name="id" value="<?= $i['id'] ?>">
+                                            <button type="submit" class="btn tiny danger">×</button>
                                         </form>
                                     </div>
                                 </div>

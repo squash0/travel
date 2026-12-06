@@ -4,8 +4,9 @@
 
 ## Ссылки
 
-- **Опубликованный сайт:*https://squash0.ifree.page* 
-- **Репозиторий GitHub:*https://github.com/squash0/travel*
+- **Опубликованный сайт:** [https://squash0.ifree.page](https://squash0.ifree.page)
+- **Репозиторий GitHub:** [https://github.com/squash0/travel](https://github.com/squash0/travel)
+
 ## Функции
 
 - Регистрация и авторизация пользователей.
